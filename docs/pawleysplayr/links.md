@@ -260,6 +260,19 @@ search:
     </div>
   </li>
   
+       <li>
+    <div>
+      <strong>SLS v6.2.0 Installation/Software Update:</strong><br>
+      Directions for updating the SLS application version. <br>
+	  Download and unzip the install package <br>
+	  , copy to USB, log in with the Daily password, go to System Tools → Update Software, select DeployAgent.exe from the USB, <br>
+	  and follow the on-screen prompts<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/sls/SensorLab_v6.2.0+Instrument.zip">
+        SensorLab_v6.2.0 Instrument.zip
+      </a>
+    </div>
+  </li>
+  
     <li>
     <div>
       <strong>Robot Immersion Control Using SensorLab Measurement Status (PDF).:</strong><br>
@@ -859,43 +872,6 @@ search:
   </li>
 
 
-  <li>
-    <div>
-      <strong>OBSOLETE - CTW_E5_EthernetIP_Config.pdf:</strong><br>
-      Short guide to configure the CasTemp Wireless E5 (CTW E5) for EtherNet/IP using the Anybus B40: includes <br>
-	  exact Level-2 menu paths, station value, I/O sizes (64 in / 128 out), recommended telegram selections (e.g., <br>
-	  Output Telegram 10 for AOI), trigger options, and save steps for Allen-Bradley/Studio 5000 integrations.<br>  
-      <a href="/downloads/ctw5/CTW_E5_EthernetIP_Config.pdf">
-        CTW_E5_EthernetIP_Config.pdf
-      </a>
-    </div>
-  </li>
-  
-    <li>
-    <div>
-      <strong>OBSOLETE - CTW_E5_EthernetIP_Config_DocImage.pdf:</strong><br>
-      Visual quick-start for configuring the CasTemp Wireless E5 (CTW E5) on EtherNet/IP: annotated screenshots of <br>
-	  the Level-2 menus, IP/network setup, I/O sizes, telegram selection, trigger/save steps, and a Studio 5000 mapping <br>
-	  example—ideal as a one-page setup reference.<br>  
-      <a href="/downloads/ctw5/CTW_E5_EthernetIP_Config_DocImage.pdf">
-        CTW_E5_EthernetIP_Config_DocImage.pdf
-      </a>
-    </div>
-  </li>
-
-  <li>
-    <div>
-      <strong>OBSOLETE - E5_Castemp_Telegram_10.pdf:</strong><br>
-      Field-by-field reference for CasTemp Wireless E5 Superheat Output Telegram #10: lists each element <br>
-	  (e.g., MODID, BAT, DATETIME, TMP, SH, TL, PRSH, ROC, ERR/ERRLIST, RSSI, HN, GN), data types and lengths, <br>
-	  byte order (high-byte first for floats/time), plus complete sample frames in ASCII and HEX with total byte<br>
-	  counts for PLC parsing.<br>  
-      <a href="/downloads/ctw5/E5_Castemp_Telegram_10.pdf">
-        E5_Castemp_Telegram_10.pdf
-      </a>
-    </div>
-  </li>
-
 
   <li>
     <div>
@@ -950,20 +926,6 @@ search:
   </li>
 
 
-
-
-  <li>
-    <div>
-      <strong>OBSOLETE -  HEN_CTWE5Parser_CLX20_AOI:</strong><br>
-      Studio 5000 v20 Add-On Instruction (L5X) for CasTemp Wireless E5 — built specifically for Output Telegram #10: <br>
-	  parses the 128-byte CTWE5:I.Data array into typed tags (datetime, temperature, superheat, TL, PRSH, ROC, <br>
-	  battery %, RSSI, error code/list, heat #, group #, module ID), with Valid/NewData/Fault status bits, included UDTs, <br>
-	  and a sample rung for quick drop-in mapping on CompactLogix/ControlLogix.<br>
-      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/ctw5/AOIs/HEN_CTWE5Parser_CLX20_AOI.zip">
-        HEN_CTWE5Parser_CLX20_AOI.zip
-      </a>
-    </div>
-  </li>
 
 </ul>
 
