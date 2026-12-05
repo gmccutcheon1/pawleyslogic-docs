@@ -951,7 +951,19 @@ search:
 
   <li>
     <div>
-      <strong>CoreTemp Level-2 Telegram UDTs (TIA Portal) — Setup & Usage:</strong><br>
+      <strong>CoreTemp Siemens Integration Quick Start v1.0 — Illustrated:</strong><br>
+      Step-by-step guide for configuring PROFINET, importing the CoreTemp Siemens FB library and UDTs, mapping the input/output process images,<br>
+      and connecting the communication-health FC, Parser and Writer FBs. Includes actual TIA Portal v18 screenshots, example DB/tag connections, commissioning, and troubleshooting.<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/coretemp/fb-udts/HEN_CoreTemp_Siemens_Quick_Start_v1_0_Illustrated.pdf">
+        HEN_CoreTemp_Siemens_Quick_Start_v1_0_Illustrated.pdf
+      </a>
+    </div>
+  </li>
+
+  <li>
+    <div>
+      <strong>LEGACY / NOT PREFERRED - CoreTemp Level-2 Telegram UDTs (TIA Portal) — Setup & Usage:</strong><br>
+      Earlier Siemens UDT setup guide retained for reference. For new Siemens integrations, use the current CoreTemp Siemens FB Integration Package below.<br>
       This document provides detailed instructions for the import of two ready-made .udt source files into <br>
 	  TIA Portal v18 and map them as structured tags directly over the CoreTemp Level-2 input/output telegram ranges, <br>
 	  then monitor and use the fields in logic.<br>
@@ -963,7 +975,8 @@ search:
   
   <li>
     <div>
-      <strong>CoreTemp Level-2 Telegram UDTs (TIA Portal) — Setup & Usage Video:</strong><br>
+      <strong>LEGACY / NOT PREFERRED - CoreTemp Level-2 Telegram UDTs (TIA Portal) — Setup & Usage Video:</strong><br>
+      Companion video for the earlier UDT-based setup guide, retained for reference.<br>
       Video illustrating the procedure described in the "CoreTemp Level-2 Telegram UDTs (TIA Portal) — Setup & Usage WIP1.pdf" <br>
       <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/coretemp/Importing+CoreTemp+UDTs.mp4">
         CoreTemp Level-2 Telegram UDTs (TIA Portal) — Setup & Usage Video
@@ -978,6 +991,23 @@ search:
 
 <ul style="list-style-type: disc; margin-left: 2em; font-size: 1.05em;">
 
+  <li>
+    <div>
+      <strong>CoreTemp Siemens FB Integration Package v1.0 — Illustrated Edition:</strong><br>
+      Preferred Siemens PROFINET integration package for CoreTemp. Developed and validated on S7-1200 with TIA Portal v18 and CoreTemp hardware. Includes:
+      <ul>
+        <li>Unprotected TIA Global Library with Parser and Writer FBs, all required UDTs, and a reusable PROFINET communication-health FC</li>
+        <li>CoreTemp v3.1 High Byte First Industrial Output telegram and applicable Anybus M40 PROFINET GSDML</li>
+        <li>Combined TIA Portal v18 example project with typed I/O mappings and example FB connections</li>
+        <li>Illustrated Quick Start guide and Telegram &amp; Interface Reference, aligned with the CoreTemp NA v3.2 manual</li>
+      </ul>
+      Provides decoded measurements, operating and diagnostic signals, cyclic process-data transmission, and timed command handling.<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/coretemp/fb-udts/HEN_CoreTemp_Siemens_Integration_Package_v1_0_Illustrated.zip">
+        HEN_CoreTemp_Siemens_Integration_Package_v1_0_Illustrated.zip
+      </a>
+    </div>
+  </li>
+
 	<li>
 	  <div>
 		<strong>CoreTemp v3.1 Industrial Output Telegram Definitions (High & Low Byte):</strong><br>
@@ -991,7 +1021,8 @@ search:
 
 	<li>
 	  <div>
-		<strong>CoreTemp Siemens UDT Suite + Parser FB (TIA Portal v18+):</strong><br>
+		<strong>LEGACY / NOT PREFERRED - CoreTemp Siemens UDT Suite + Parser FB:</strong><br>
+        Earlier Siemens Parser/UDT package retained for reference. For new Siemens integrations, use the current Siemens FB Integration Package above.<br>
 		Complete set of Siemens TIA Portal UDTs and SCL Function Block for CoreTemp Level-2 communication. Includes:
 		<ul>
 		  <li><code>udt_CoreTemp_Tx_PLC2CT</code> – Input telegram (PLC → CoreTemp)</li>
