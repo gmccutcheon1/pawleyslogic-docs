@@ -861,6 +861,20 @@ search:
 
   <li>
     <div>
+      <strong>CasTemp Wireless E5 — Basic Instrument Configuration (Rev 1.0, PDF):</strong><br>
+      Illustrated, step-by-step field guide for setting up the CasTemp Wireless E5 (CTW E5) instrument.<br>
+      Covers configuration login and menu navigation, Instrument ID, temperature units, date/time, wireless Location ID,
+      QUBE and remote display settings, measuring interval, installed card identification, and saving settings with an automatic restart.<br>
+      Includes QUBE pairing and unpairing procedures, bench testing with a shorting bar, and verification of temperature measurements.<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/ctw5/CTW_E5_Basic_Instrument_Configuration_Rev1.0.pdf">
+        CTW_E5_Basic_Instrument_Configuration_Rev1.0.pdf
+      </a>
+    </div>
+  </li>
+
+
+  <li>
+    <div>
       <strong>OBSOLETE - CTW E5 EtherNet/IP Commissioning (Rev 2, 2026-01-01):</strong><br>
       Step-by-step guide and links for connecting a CasTemp Wireless E5 to ControlLogix/CompactLogix in Studio 5000: <br>
 	  install the Anybus M40 EDS, create the module, and set PLC sizes (Input 128 bytes, Output 64 bytes). <br>
