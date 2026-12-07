@@ -875,6 +875,32 @@ search:
 
   <li>
     <div>
+      <strong>CasTemp Wireless E5 — EtherNet/IP Instrument Configuration (Rev 1.0, PDF):</strong><br>
+      Illustrated, step-by-step field guide for configuring the CTW E5 instrument for EtherNet/IP communication with Rockwell CompactLogix/ControlLogix PLCs.<br>
+      Covers configuration login, installed card identification, Level-2 menu navigation, Output Telegram <code>3</code> and Input Telegram <code>7</code> for the HEN AOIs,
+      trigger and I/O size settings, static IP addressing, assembly identifiers, and verification of retained settings after restart.<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/ctw5/CTW_E5_EtherNetIP_Instrument_Configuration_Rev1.0.pdf">
+        CTW_E5_EtherNetIP_Instrument_Configuration_Rev1.0.pdf
+      </a>
+    </div>
+  </li>
+
+
+  <li>
+    <div>
+      <strong>CasTemp Wireless E5 — PROFINET Instrument Configuration (Rev 1.0, PDF):</strong><br>
+      Illustrated, step-by-step field guide for configuring the CTW E5 instrument for PROFINET communication with Siemens PLCs.<br>
+      Covers configuration login, installed card identification, Level-2 menu navigation, Output Telegram <code>3</code> and Input Telegram <code>7</code> for the HEN FB library,
+      trigger and I/O size settings, and verification of retained settings after restart. Identifies external PROFINET device name and IP address assignment as a customer responsibility.<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/ctw5/CTW_E5_PROFINET_Instrument_Configuration_Rev1.0.pdf">
+        CTW_E5_PROFINET_Instrument_Configuration_Rev1.0.pdf
+      </a>
+    </div>
+  </li>
+
+
+  <li>
+    <div>
       <strong>OBSOLETE - CTW E5 EtherNet/IP Commissioning (Rev 2, 2026-01-01):</strong><br>
       Step-by-step guide and links for connecting a CasTemp Wireless E5 to ControlLogix/CompactLogix in Studio 5000: <br>
 	  install the Anybus M40 EDS, create the module, and set PLC sizes (Input 128 bytes, Output 64 bytes). <br>
