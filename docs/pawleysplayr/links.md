@@ -861,13 +861,29 @@ search:
 
   <li>
     <div>
-      <strong>CasTemp Wireless E5 — Basic Instrument Configuration (Rev 1.0, PDF):</strong><br>
+      <strong>CasTemp Wireless E5 — Basic Instrument Configuration (Rev 1.1, PDF):</strong><br>
       Illustrated, step-by-step field guide for setting up the CasTemp Wireless E5 (CTW E5) instrument.<br>
       Covers configuration login and menu navigation, Instrument ID, temperature units, date/time, wireless Location ID,
       QUBE and remote display settings, measuring interval, installed card identification, and saving settings with an automatic restart.<br>
+      Rev 1.1 adds instructions for reading and verifying the firmware versions of all installed cards against the required minimum versions.<br>
       Includes QUBE pairing and unpairing procedures, bench testing with a shorting bar, and verification of temperature measurements.<br>
-      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/ctw5/CTW_E5_Basic_Instrument_Configuration_Rev1.0.pdf">
-        CTW_E5_Basic_Instrument_Configuration_Rev1.0.pdf
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/ctw5/CTW_E5_Basic_Instrument_Configuration_Rev1.1.pdf">
+        CTW_E5_Basic_Instrument_Configuration_Rev1.1.pdf
+      </a>
+    </div>
+  </li>
+
+
+  <li>
+    <div>
+      <strong>CasTemp Wireless E5 — Verify Card Firmware Versions (Rev 1.0, PDF):</strong><br>
+      Illustrated, step-by-step field guide for checking the firmware versions of installed cards on a CasTemp Wireless E5 instrument.<br>
+      Covers configuration login, accessing the Cards menu, identifying installed cards, reading and recording firmware versions,
+      and comparing them against the required minimums.<br>
+      <strong>Current minimum firmware:</strong> <code>5.9.1</code> or higher for all Anybus modules (including EtherNet/IP and PROFINET),
+      and <code>5.9.0</code> or higher for Carrier, Display, and other non-Anybus cards.<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/ctw5/CTW_E5_Verify_Card_Firmware_Versions_Rev1.0.pdf">
+        CTW_E5_Verify_Card_Firmware_Versions_Rev1.0.pdf
       </a>
     </div>
   </li>
