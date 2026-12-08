@@ -981,6 +981,18 @@ search:
     </div>
   </li>
 
+  <li>
+    <div>
+      <strong>HEN_CTWE5 Parser + Writer — CasTemp Wireless E5 Rockwell AOIs (Logix v20, Parser Rev 1.3 / Writer Rev 1.2):</strong><br>
+      Studio 5000 / RSLogix 5000 v20-compatible package containing the CTW E5 Parser Rev 1.3 and Writer Rev 1.2 AOIs, manually converted from the current Logix v34 versions. Functionality and telegram requirements remain the same as the v34 releases.<br>
+      <strong>E5 settings:</strong> Output Telegram <code>3</code>, Input Telegram <code>7</code>; instrument Input <code>64 bytes</code>, Output <code>240 bytes</code> (PLC Input <code>240 SINT</code>, Output <code>64 SINT</code>).<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/ctw5/AOIs/HEN_CTWE5_AOIs_LogixV20_Rev1.3_1.2.zip" download>
+        HEN_CTWE5_AOIs_LogixV20_Rev1.3_1.2.zip
+      </a>
+    </div>
+  </li>
+
+
 
 
 </ul>
