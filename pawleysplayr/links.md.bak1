@@ -37,8 +37,8 @@ search:
   <li>
     <div>
       <strong>Simple field guide to verify the operating system on SLS/iM2 units:</strong><br>
-      This guide develooped by I.Toro outlines a simple method to determine the operating system version (Windows 7 vs. Windows 10) on SensorLab (SLS) <br>
-	  and iM2 instruments by navigating to the “About” screen and verifying the OS string..<br>
+      This guide developed by I.Toro outlines a simple method to determine the operating system version (Windows 7 vs. Windows 10) on SensorLab (SLS) <br>
+	  and iM2 instruments by navigating to the “About” screen and verifying the OS string.<br>
       <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/sls/help_docs/SLS+W7+vs+W10+Identification.pdf">
         SLS W7 vs W10 Identification.pdf
       </a>
@@ -85,10 +85,22 @@ search:
   
     <li>
     <div>
+      <strong>IM2/SensorLab Optional mA Input — Analog Encoder / Laurel QLS-2 Splitter Wiring Reference:</strong><br>
+      Wiring reference showing a typical 4–20 mA analog encoder connected through a Laurel QLS-2 loop splitter to the <br>
+      IM2/SensorLab optional mA input module. Includes encoder, splitter, and IM2/SLS signal/return terminal mapping. <br>
+      Although based on a Nucor Hickman EAF installation, the wiring arrangement is a useful reference for similar IM2/SLS mA-input applications.<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/general/Nucor+Hickman+EAF+Analog+Encoder+Splitter+Wiring.pdf">
+        Nucor Hickman EAF Analog Encoder Splitter Wiring.pdf
+      </a>
+    </div>
+  </li>
+
+  <li>
+    <div>
       <strong>Disable QUBE Wireless Sleep Mode on SLS:</strong><br>
       Step-by-step guide to disable QUBE Wireless sleep on SensorLab Steel (SLS)—includes the exact menu path <br>
 	  (login 2448 → Settings → Configure → Basic Instrument Setup → Dual Station Setup), which option to check for <br>
-	  “Wireless via Wireless 1,” and how to save and activate the new program..<br>
+	  “Wireless via Wireless 1,” and how to save and activate the new program.<br>
       <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/sls/help_docs/Disable+QUBE+Wireless+Sleep+Mode+on+SLS.pdf">
         Disable QUBE Wireless Sleep Mode on SLS.pdf
       </a>
@@ -101,7 +113,7 @@ search:
     <div>
       <strong>SLS Probe Input Channel Settings:</strong><br>
       Reference guide for configuring SensorLab Steel (SLS) probe input sources. Explains how to assign wireless QUBE inputs or <br>
-	  internal ADC channels to Stations A and B, including selection of the upper and lower wired probe connectors..<br>
+	  internal ADC channels to Stations A and B, including selection of the upper and lower wired probe connectors.<br>
       <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/sls/help_docs/SLS+Probe+Input+Channel+Settings.pdf">
         SLS Probe Input Channel Settings.pdf
       </a>
@@ -114,7 +126,7 @@ search:
     <div>
       <strong>Disable QUBE Wireless Safety on SLS:</strong><br>
       Quick steps to disable QUBE Wireless Safety on SensorLab Steel (SLS): navigate to Settings → Wireless Safety, <br>
-	  uncheck “Wireless safety mode enabled,” then Save and commit program changes—includes annotated screenshots..<br>
+	  uncheck “Wireless safety mode enabled,” then Save and commit program changes—includes annotated screenshots.<br>
       <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/sls/help_docs/Disable+QUBE+Wireless+Safety+on+SLS.pdf">
         Disable QUBE Wireless Safety on SLS.pdf
       </a>
@@ -189,7 +201,7 @@ search:
     <div>
       <strong>IM2/SensorLab Thermocouple BathLevel Configuration:</strong><br>
       Thermocouple Bath Level Detection (SensorLab): Step-by-step guide to configuring temperature-rise bath level <br>
-	  parameters and verifying detection by monitoring the Bath Level status bit (status-bit only commissioning)..<br>
+	  parameters and verifying detection by monitoring the Bath Level status bit (status-bit only commissioning).<br>
       <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/sls/help_docs/SensorLab+Thermocouple+BathLevel.pdf">
         SensorLab Thermocouple BathLevel.pdf
       </a>
@@ -248,6 +260,19 @@ search:
     </div>
   </li>
   
+       <li>
+    <div>
+      <strong>SLS v6.2.0 Installation/Software Update:</strong><br>
+      Directions for updating the SLS application version. <br>
+	  Download and unzip the install package <br>
+	  , copy to USB, log in with the Daily password, go to System Tools → Update Software, select DeployAgent.exe from the USB, <br>
+	  and follow the on-screen prompts<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/sls/SensorLab_v6.2.0+Instrument.zip">
+        SensorLab_v6.2.0 Instrument.zip
+      </a>
+    </div>
+  </li>
+  
     <li>
     <div>
       <strong>Robot Immersion Control Using SensorLab Measurement Status (PDF).:</strong><br>
@@ -276,7 +301,7 @@ search:
   <li>
     <div>
       <strong>iM2SensorLab SensorLabSteel SensorLabMultilance 8.3.1 Manual:</strong><br>
-      IM2/SLS Manual .<br>
+      IM2/SLS Manual.<br>
       <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/sls/iM2SensorLab_SensorLabSteel_SensorLabMultilance_8_3_1_EN_original.pdf">
         iM2SensorLab_SensorLabSteel_SensorLabMultilance_8_3_1_EN_original.pdf
       </a>
@@ -318,7 +343,7 @@ search:
       <strong>SLS v3.3.0 Instrument Only Installer:</strong><br>
       SLS v3.3.0 Instrument Only Installer .<br>
       <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/sls/SensorLab_v3.3.0.zip">
-        SensorLab_v3.3.0_InstumentOnly.zip
+        SensorLab_v3.3.0_InstrumentOnly.zip
       </a>
     </div>
   </li>
@@ -338,7 +363,7 @@ search:
       <strong>SLS v3.8.0 Instrument Only Installer:</strong><br>
       SLS v3.8.0 Instrument Only Installer .<br>
       <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/sls/SensorLab_v3.8.0_InstrumentOnly.zip">
-        SensorLab_v3.8.0_InstumentOnly.zip
+        SensorLab_v3.8.0_InstrumentOnly.zip
       </a>
     </div>
   </li>
@@ -381,7 +406,7 @@ search:
   <li>
     <div>
       <strong>Set up SLS for ProfiNet Output Registers:</strong><br>
-      Directions for enabling the ProfiNet module and seting it up to used Output registers up the SLS .<br>
+      Directions for enabling the ProfiNet module and setting it up to use Output Registers on the SLS.<br>
       <a href="/downloads/sls/sls_output_register_files_pnet/Set up SLS for ProfiNet Output Registers.pdf">
         Set up SLS for ProfiNet Output Registers.pdf
       </a>
@@ -413,7 +438,7 @@ search:
     <li>
     <div>
       <strong>SLS Output Register Memory Organization Reference for ProfiNet :</strong><br>
-      Illustration mapping Output register data from the SLS internalling using TIA Portal .<br>
+      Illustration mapping SLS Output Register data internally using TIA Portal.<br>
       <a href="/downloads/sls/sls_output_register_files_pnet/SLS Output Register Memory Organization Reference- PNet.pdf">
         SLS Output Register Memory Organization Reference- PNet.pdf
       </a>
@@ -470,7 +495,7 @@ search:
       <strong>Set up PLC for EIP Generic Ethernet Module Communication to SLS :</strong><br>
       Step-by-step setup for connecting SensorLab Steel (SLS) to an Allen-Bradley CompactLogix/ControlLogix via a <br>
 	  Generic Ethernet Module in Studio 5000: includes example IP settings, exact connection parameters, the “don’t use unicast” <br>
-	  checkbox, offline download note, and how to view raw data (hex) in the input array, plus a Loom video link..<br>
+	  checkbox, offline download note, and how to view raw data (hex) in the input array, plus a Loom video link.<br>
       <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/sls/help_docs/Set+up+PLC+for+EIP+Generic+Ethernet+Module+Communication+to+SLS.pdf">
         Set up PLC for EIP Generic Ethernet Module Communication to SLS.pdf
       </a>
@@ -483,8 +508,6 @@ search:
 
 ---
 
-</ul>
-
 ### IM2/SLS AOI
 <ul style="list-style-type: disc; margin-left: 2em; font-size: 1.05em;">
 
@@ -494,7 +517,7 @@ search:
       <strong>SLS Example PLC Output Register AOI Use Rev2:</strong><br>
       Hands-on guide to using the SLSRegisterAssembler_CLX34 AOI (updated to HEN_SLSParser_SLS2PLC_AOI_v2.1) with CompactLogix/ControlLogix: shows how to import the AOI, <br>
 	  map the SLS 130-byte :I.Data array, create SLSParsedDataSet result tags (per station), verify parsed fields, and configure <br>
-	  a Generic EtherNet/IP module—includes a Loom demo link..<br>
+	  a Generic EtherNet/IP module—includes a Loom demo link.<br>
       <a href="/downloads/sls/SLS Example PLC Output Register AOI Use Rev2.pdf">
         SLS Example PLC Output Register AOI Use Rev2.pdf
       </a>
@@ -505,7 +528,7 @@ search:
     <div>
       <strong>HEN_SLSParser_SLS2PLC_AOI_v2.2:</strong><br>
       Studio 5000 Add-On Instruction pack for SensorLab Steel (SLS) to CompactLogix/ControlLogix: Parses the INT[130] input byte array<br> 
-	  from a Heraeus SLS whose EIP output communication is configured to <USE REGISTERS> into 2 user defined udt_SLS_OutputReg structures,<br> 
+	  from a Heraeus SLS whose EIP output communication is configured to <code>Use Registers</code> into 2 user defined udt_SLS_OutputReg structures,<br> 
 	  one per StationID. Requires SLS Output Registers Low-byte first.<br>
       <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/sls/AOIs/HEN_SLSParser_SLS2PLC_AOI_v2.2.zip" download>
         HEN_SLSParser_SLS2PLC_AOI_v2.2.zip
@@ -539,7 +562,7 @@ search:
   <li>
     <div>
       <strong>Hydris V1.4.2 Manual:</strong><br>
-      Hydris Manual .<br>
+      Hydris Manual.<br>
       <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/hyd/Hydris_V1.4.2_EN_original.pdf">
         Hydris_V1.4.2_EN_original.pdf
       </a>
@@ -549,7 +572,7 @@ search:
   <li>
     <div>
       <strong>HydroVAS v1.4.0 Manual:</strong><br>
-      HydroVAS Manual .<br>
+      HydroVAS Manual.<br>
       <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/hyd/HydroVAS_User_Manual_EN_v1.4.0_original.pdf">
         HydroVAS_User_Manual_EN_v1.4.0_original.pdf
       </a>
@@ -563,35 +586,77 @@ search:
 <ul style="list-style-type: disc; margin-left: 2em; font-size: 1.05em;">
 
 
-
   <li>
     <div>
-      <strong>HEN_HydrisParser_Hyd2PLC v3.2 Short Description.pdf:</strong><br>
-      List of fields .<br>
-      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/hyd/HEN_HydrisParser_Hyd2PLC+v3.2+Short+Description.pdf">
-        HEN_HydrisParser_Hyd2PLC v3.2 Short Description.pdf
+      <strong>Hydris / HydroVAS Rockwell AOI Integration Guide v4.0 / v1.0:</strong><br>
+      Current customer and field guide for installing, configuring, and commissioning the Hydris Rockwell Parser v4.0 and Writer v1.0 AOIs.<br>
+      Covers the Anybus M40 EDS, EtherNet/IP module setup, AOI import and connections, PLCAligned v2 telegram requirements, example routines, commissioning, and troubleshooting.<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/hyd/HEN_Hydris_Rockwell_AOI_Integration_Guide_v4.0-v1.0.pdf">
+        HEN_Hydris_Rockwell_AOI_Integration_Guide_v4.0-v1.0.pdf
       </a>
     </div>
   </li>
 
-
+  <li>
+    <div>
+      <strong>Hydris / HydroVAS Rockwell AOI Integration Package v4.0 / v1.0:</strong><br>
+      Complete CompactLogix/ControlLogix EtherNet/IP integration package for Hydris/HydroVAS v3.7+. Includes Parser v4.0 and Writer v1.0 AOIs,<br>
+      validated example routines, PLCAligned v2 telegrams, Anybus M40 EDS, and current customer integration/reference documentation. Validated in RSLogix 5000 v20.05 and Studio 5000 v34 with Hydris/HydroVAS hardware regression.<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/hyd/aoi-udts/HEN_Hydris_Rockwell_AOIs_v4.0-v1.0_2026-09-16.zip">
+        HEN_Hydris_Rockwell_AOIs_v4.0-v1.0_2026-09-16.zip
+      </a>
+    </div>
+  </li>
 
   <li>
     <div>
-      <strong>HEN_HydrisParser_Hyd2PLC_AOI:</strong><br>
-      Studio 5000 v20 Add-On Instruction (L5X) for Hydris/HydroVAS using “Industrial Output Telegram PLCAligned – Low Byte v1” (Hydris→PLC).<br>
-	  Direct overlay/COP into a matching UDT with clean status/state/error/result tags and derived BOOLs for robot/automation logic.<br>
-      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/hyd/aoi-udts/HEN_HydrisParser_Hyd2PLC_AOI_v3.3.zip">
-        HEN_HydrisParser_Hyd2PLC_AOI_v3.3.zip
+      <strong>HEN_HydrisParser_Hyd2PLC v4.0:</strong><br>
+      Rockwell Add-On Instruction for parsing the 244-byte Hydris/HydroVAS-to-PLC EtherNet/IP image using PLCAligned Low Byte v1/v2.<br>
+      Provides standardized Parsed/Derived data, decoded measurement/state/error status, communication health, automation-ready signals, and derived HLive with validated transient-NaN handling. PLCAligned v2 is preferred.<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/hyd/aoi-udts/HEN_HydrisParser_Hyd2PLC_v4.0.zip">
+        HEN_HydrisParser_Hyd2PLC_v4.0.zip
+      </a>
+    </div>
+  </li>
+
+  <li>
+    <div>
+      <strong>HEN_HydrisWrite_PLC2Hyd v1.0:</strong><br>
+      Rockwell Add-On Instruction for the Hydris/HydroVAS v3.7+ PLC-to-Hydris 64-byte input telegram. Handles Heat Number, K/f factor,<br>
+      Start Measurement, Stop Measurement, required Level 2 flags, command sequencing, and communications-fault recovery.<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/hyd/aoi-udts/HEN_HydrisWrite_PLC2Hyd_v1.0.zip">
+        HEN_HydrisWrite_PLC2Hyd_v1.0.zip
       </a>
     </div>
   </li>
   
   
+  <li>
+    <div>
+      <strong>Hydris / HydroVAS Siemens FB Integration Package v1.0:</strong><br>
+      Preferred Siemens integration package for Hydris/HydroVAS v3.7+. Includes the Parser v1.5 and Writer v1.0 FBs with required UDTs,<br>
+      PLCAligned High Byte v2 telegram, PROFINET GSDML, customer reference, and quick-start documentation. Developed and validated in TIA Portal v18 with real Hydris hardware.<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/hyd/fb-udts/HEN_Hydris_Siemens_Integration_Package_v1_0.zip">
+        HEN_Hydris_Siemens_Integration_Package_v1_0.zip
+      </a>
+    </div>
+  </li>
+
+  <li>
+    <div>
+      <strong>Hydris / HydroVAS Siemens Integration Quick Start v1.0:</strong><br>
+      Concise setup guide for installing the PROFINET GSDML when required, loading PLCAligned High Byte v2, importing the Siemens FB library and UDTs,<br>
+      mapping the Hydris process images, connecting communication health, and compiling/commissioning the integration.<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/hyd/HEN_Hydris_Siemens_Quick_Start_v1_0.pdf">
+        HEN_Hydris_Siemens_Quick_Start_v1_0.pdf
+      </a>
+    </div>
+  </li>
+
   <li>
   <div>
-    <strong>Hydris_Siemens_TIA_Portal_Integration_v1:</strong><br>
-    Step-by-step integration guide for Siemens TIA Portal (v18) using the FC_HEN_HydrisParser_Hyd2PLC parser.<br>
+    <strong>LEGACY / NOT PREFERRED - Hydris_Siemens_TIA_Portal_Integration_v1:</strong><br>
+    Earlier FC-based Siemens TIA Portal integration guide retained for reference. For new Siemens integrations, use the current Siemens FB Integration Package above.<br>
     Covers source import, UDT generation, overlay tag mapping, Data Block structure, ladder call implementation, and live monitoring of parsed and derived values.<br>
     Includes configuration notes for byte-aligned telegrams, byte order requirements, and correct input address mapping.<br>
     <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/hyd/Hydris+Siemens+Tia+Portal+Integration+v1.pdf">
@@ -603,9 +668,9 @@ search:
 
 <li>
   <div>
-    <strong>HEN_HydrisParser_Hyd2PLC_Siemens_FC:</strong><br>
+    <strong>LEGACY / NOT PREFERRED - HEN_HydrisParser_Hyd2PLC_Siemens_FC:</strong><br>
+    Earlier Siemens FC-based parser package retained for reference. For new Siemens integrations, use the current Siemens FB Integration Package above.<br>
     Siemens TIA Portal SCL function (FC) and supporting UDTs for parsing Hydris/HydroVAS data using PLC-aligned output telegrams.<br>
-    Designed for direct overlay of the Hydris input image into a structured UDT with clean parsed values and derived BOOLs for automation logic.<br>
     Includes FC_HEN_HydrisParser_Hyd2PLC.scl and associated UDT definitions for Parsed and Derived result structures.<br>
     <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/hyd/HEN_Hydris_Siemens_FC_v1_0.zip">
       HEN_Hydris_Siemens_FC_v1_0.zip
@@ -651,6 +716,40 @@ search:
 <ul style="list-style-type: disc; margin-left: 2em; font-size: 1.05em;">
 
 
+  <li>
+    <div>
+      <strong>CasTemp Wireless E4 (Windows) — Rockwell Parser and Writer AOIs (Parser v1.5 / Writer v1.9):</strong><br>
+      Studio 5000 v34 EtherNet/IP AOIs for CompactLogix/ControlLogix. The Parser decodes the configured 128-byte CasTemp input
+      image into measurements and diagnostic/status tags; the Writer sends ReadyToCast, Heat Number, Grade Number,
+      Superheat Limit, and Ladle Empty Time. Both AOI exports include their required UDT dependencies.<br>
+      <strong>IMPORTANT — Updated CasTemp output telegram required:</strong> The Parser requires a telegram containing
+      <strong>both <code>ErrorState</code> and <code>ErrorPresent</code></strong>, in that order, after <code>ModuleID</code>.
+      <code>ErrorState</code> occupies four bytes (input data indexes 31–34), followed by the one-byte
+      <code>ErrorPresent</code> (index 35). The remaining telegram fields must also match the AOI's configured field order.
+      <strong>Older telegrams lacking either field are not compatible.</strong><br>
+      Imported, verified, and tested with actual CompactLogix/CasTemp hardware using Studio 5000 v34.
+      The Anybus M30 EDS file is downloadable separately under EDS/GSDML Related below.<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/ctw/HEN_CasTemp_AOIs_v34.zip" download>
+        HEN_CasTemp_AOIs_v34.zip
+      </a>
+    </div>
+  </li>
+
+
+  <li>
+    <div>
+      <strong>CasTemp Wireless E4 (Windows) — EtherNet/IP Instrument Setup for Rockwell AOIs (PDF):</strong><br>
+      Screenshot-based, click-by-click field guide for configuring the CTW E4 Windows instrument for the current CompactLogix/ControlLogix AOIs.<br>
+      Covers creating the required 12-field output telegram with <code>ErrorState</code> followed by <code>ErrorPresent</code>, configuring the
+      EtherNet/IP device with required <code>COM2</code> and <code>Use for input</code> settings, and linking the telegram using <code>On demand</code> operation.<br>
+      Includes saving, restarting, and checking the CTW configuration. Names and IP addresses shown are examples; use site-approved values.<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/ctw/CTW_E4_EtherNetIP_Instrument_Setup.pdf">
+        CTW_E4_EtherNetIP_Instrument_Setup.pdf
+      </a>
+    </div>
+  </li>
+
+
  <li>
     <div>
       <strong>CasTemp, CasTemp Wireless and CasTemp Superheat manual v2.1:</strong><br>
@@ -676,9 +775,29 @@ search:
 
   <li>
     <div>
+      <strong>CasTemp v7.5.0 Remote Software Install:</strong><br>
+      CasTemp v7.5.0 Remote Software Install<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/ctw/castemp_v7.5.0_Remote.zip">
+        castemp_v7.5.0_Remote.zip
+      </a>
+    </div>
+  </li>
+
+  <li>
+    <div>
+      <strong>CasTemp v7.5.0 Instrument Software Install:</strong><br>
+      CasTemp v7.5.0 Instrument Software Install<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/ctw/castemp_v7.5.0_Instrument.zip">
+        castemp_v7.5.0_Instrument.zip
+      </a>
+    </div>
+  </li>
+
+  <li>
+    <div>
       <strong>CasTemp / CasTemp Wireless — Licensing (PDF):</strong><br>
       How to generate the Hardware ID, submit the approval form, receive the .lic file, and activate the license <br>
-	  on the instrument via License → Update (includes version requirement and typical status messages).<br>  
+	  on the instrument via License → Update (includes version requirement and typical status messages.<br>  
       <a href="/downloads/ctw/CTW Licensing.pdf">
         CTW Licensing.pdf
       </a>
@@ -689,7 +808,7 @@ search:
     <div>
       <strong>CasTemp Wireless — Verifying the EtherNet/IP Module (PDF):</strong><br>
       How to confirm an Anybus M30/M40 EtherNet/IP module is installed (visual ID from the faceplate), plus safe removal/reinstallation <br>
-	  steps with Torx T8, power-off precautions, and alignment warnings for the CompactFlash connector..<br>  
+	  steps with Torx T8, power-off precautions, and alignment warnings for the CompactFlash connector.<br>  
       <a href="/downloads/ctw/CTW - Verifying the EthernetIP Module in a CasTemp Wireless Unit.pdf">
         CTW - Verifying the EthernetIP Module in a CasTemp Wireless Unit.pdf
       </a>
@@ -742,10 +861,66 @@ search:
 
   <li>
     <div>
-      <strong>**OBSOLETE** CTW E5 EtherNet/IP Commissioning (Rev 2, 2026-01-01):</strong><br>
+      <strong>CasTemp Wireless E5 — Basic Instrument Configuration (Rev 1.1, PDF):</strong><br>
+      Illustrated, step-by-step field guide for setting up the CasTemp Wireless E5 (CTW E5) instrument.<br>
+      Covers configuration login and menu navigation, Instrument ID, temperature units, date/time, wireless Location ID,
+      QUBE and remote display settings, measuring interval, installed card identification, and saving settings with an automatic restart.<br>
+      Rev 1.1 adds instructions for reading and verifying the firmware versions of all installed cards against the required minimum versions.<br>
+      Includes QUBE pairing and unpairing procedures, bench testing with a shorting bar, and verification of temperature measurements.<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/ctw5/CTW_E5_Basic_Instrument_Configuration_Rev1.1.pdf">
+        CTW_E5_Basic_Instrument_Configuration_Rev1.1.pdf
+      </a>
+    </div>
+  </li>
+
+
+  <li>
+    <div>
+      <strong>CasTemp Wireless E5 — Verify Card Firmware Versions (Rev 1.0, PDF):</strong><br>
+      Illustrated, step-by-step field guide for checking the firmware versions of installed cards on a CasTemp Wireless E5 instrument.<br>
+      Covers configuration login, accessing the Cards menu, identifying installed cards, reading and recording firmware versions,
+      and comparing them against the required minimums.<br>
+      <strong>Current minimum firmware:</strong> <code>5.9.1</code> or higher for all Anybus modules (including EtherNet/IP and PROFINET),
+      and <code>5.9.0</code> or higher for Carrier, Display, and other non-Anybus cards.<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/ctw5/CTW_E5_Verify_Card_Firmware_Versions_Rev1.0.pdf">
+        CTW_E5_Verify_Card_Firmware_Versions_Rev1.0.pdf
+      </a>
+    </div>
+  </li>
+
+
+  <li>
+    <div>
+      <strong>CasTemp Wireless E5 — EtherNet/IP Instrument Configuration (Rev 1.0, PDF):</strong><br>
+      Illustrated, step-by-step field guide for configuring the CTW E5 instrument for EtherNet/IP communication with Rockwell CompactLogix/ControlLogix PLCs.<br>
+      Covers configuration login, installed card identification, Level-2 menu navigation, Output Telegram <code>3</code> and Input Telegram <code>7</code> for the HEN AOIs,
+      trigger and I/O size settings, static IP addressing, assembly identifiers, and verification of retained settings after restart.<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/ctw5/CTW_E5_EtherNetIP_Instrument_Configuration_Rev1.0.pdf">
+        CTW_E5_EtherNetIP_Instrument_Configuration_Rev1.0.pdf
+      </a>
+    </div>
+  </li>
+
+
+  <li>
+    <div>
+      <strong>CasTemp Wireless E5 — PROFINET Instrument Configuration (Rev 1.0, PDF):</strong><br>
+      Illustrated, step-by-step field guide for configuring the CTW E5 instrument for PROFINET communication with Siemens PLCs.<br>
+      Covers configuration login, installed card identification, Level-2 menu navigation, Output Telegram <code>3</code> and Input Telegram <code>7</code> for the HEN FB library,
+      trigger and I/O size settings, and verification of retained settings after restart. Identifies external PROFINET device name and IP address assignment as a customer responsibility.<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/ctw5/CTW_E5_PROFINET_Instrument_Configuration_Rev1.0.pdf">
+        CTW_E5_PROFINET_Instrument_Configuration_Rev1.0.pdf
+      </a>
+    </div>
+  </li>
+
+
+  <li>
+    <div>
+      <strong>OBSOLETE - CTW E5 EtherNet/IP Commissioning (Rev 2, 2026-01-01):</strong><br>
       Step-by-step guide and links for connecting a CasTemp Wireless E5 to ControlLogix/CompactLogix in Studio 5000: <br>
 	  install the Anybus M40 EDS, create the module, and set PLC sizes (Input 128 bytes, Output 64 bytes). <br>
-	  Includes an optional AOI for parsing Output Telegram #10, instrument-side tips, and a quick PLC checklist..<br>  
+	  Includes instrument-side tips, and a quick PLC checklist.<br>  
       <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/ctw5/CTW-E5_EIP_Commissioning_Rev2_2026-06-01.pdf">
         CTW-E5_EIP_Commissioning_Rev2_2026-06-01.pdf
       </a>
@@ -753,50 +928,13 @@ search:
   </li>
 
 
-  <li>
-    <div>
-      <strong>**OBSOLETE** CTW_E5_EthernetIP_Config.pdf:</strong><br>
-      Short guide to configure the CasTemp Wireless E5 (CTW E5) for EtherNet/IP using the Anybus B40: includes <br>
-	  exact Level-2 menu paths, station value, I/O sizes (64 in / 128 out), recommended telegram selections (e.g., <br>
-	  Output Telegram 10 for AOI), trigger options, and save steps for Allen-Bradley/Studio 5000 integrations.<br>  
-      <a href="/downloads/ctw5/CTW_E5_EthernetIP_Config.pdf">
-        CTW_E5_EthernetIP_Config.pdf
-      </a>
-    </div>
-  </li>
-  
-    <li>
-    <div>
-      <strong>CTW_E5_EthernetIP_Config_DocImage.pdf:</strong><br>
-      Visual quick-start for configuring the CasTemp Wireless E5 (CTW E5) on EtherNet/IP: annotated screenshots of <br>
-	  the Level-2 menus, IP/network setup, I/O sizes, telegram selection, trigger/save steps, and a Studio 5000 mapping <br>
-	  example—ideal as a one-page setup reference.<br>  
-      <a href="/downloads/ctw5/CTW_E5_EthernetIP_Config_DocImage.pdf">
-        CTW_E5_EthernetIP_Config_DocImage.pdf
-      </a>
-    </div>
-  </li>
-
-  <li>
-    <div>
-      <strong>**OBSOLETE** E5_Castemp_Telegram_10.pdf:</strong><br>
-      Field-by-field reference for CasTemp Wireless E5 Superheat Output Telegram #10: lists each element <br>
-	  (e.g., MODID, BAT, DATETIME, TMP, SH, TL, PRSH, ROC, ERR/ERRLIST, RSSI, HN, GN), data types and lengths, <br>
-	  byte order (high-byte first for floats/time), plus complete sample frames in ASCII and HEX with total byte<br>
-	  counts for PLC parsing.<br>  
-      <a href="/downloads/ctw5/E5_Castemp_Telegram_10.pdf">
-        E5_Castemp_Telegram_10.pdf
-      </a>
-    </div>
-  </li>
-
 
   <li>
     <div>
       <strong>HEN_CTWE5Parser_CLX34_UserGuide:</strong><br>
       This document provides detailed instructions for importing and using the HEN_CTWE5Parser_CLX3x Add-On Instruction <br>
-	  in Rockwell Studio5000, including tag setup, telegram parsing, and module connection options for Heraeus CasTemp Wireless E5 (CTW5) instruments.<br>  
-      Parsed values include process measurements, diagnostics, and metadata from the wireless QUBE module::<br>
+	  in Rockwell Studio 5000, including tag setup, telegram parsing, and module connection options for Heraeus CasTemp Wireless E5 (CTW5) instruments.<br>  
+      Parsed values include process measurements, diagnostics, and metadata from the wireless QUBE module:<br>
       <a href="/downloads/ctw5/HEN_CTWE5Parser_CLX34_UserGuide.pdf">
         HEN_CTWE5Parser_CLX34_UserGuide.pdf
       </a>
@@ -809,7 +947,7 @@ search:
       <strong>CTW E5 EIP Comms Configuration and EDS Installation Rev1:</strong><br>
       Step-by-step setup for CasTemp Wireless E5 on EtherNet/IP in Studio 5000, including installing the Anybus CompactCom 40 EDS via the <br>
 	  EIP Hardware Installation Tool, creating the module, setting 128-byte Input / 64-byte Output (SINT) assemblies, and noting key tags like CTWE5:I.Data <br>
-	  and ConnectionFaulted.:<br>
+	  and ConnectionFaulted.<br>
       <a href="/downloads/ctw5/CTW E5 EIP Comms Configuration and EDS Installation Rev1.pdf">
         CTW E5 EIP Comms Configuration and EDS Installation Rev1.pdf
       </a>
@@ -821,25 +959,45 @@ search:
 ### CTW E5 AOI
 <ul style="list-style-type: disc; margin-left: 2em; font-size: 1.05em;">
 
-
-
   <li>
     <div>
-      <strong>**OBSOLETE**  HEN_CTWE5Parser_CLX20_AOI:</strong><br>
-      Studio 5000 v20 Add-On Instruction (L5X) for CasTemp Wireless E5 — built specifically for Output Telegram #10: <br>
-	  parses the 128-byte CTWE5:I.Data array into typed tags (datetime, temperature, superheat, TL, PRSH, ROC, <br>
-	  battery %, RSSI, error code/list, heat #, group #, module ID), with Valid/NewData/Fault status bits, included UDTs, <br>
-	  and a sample rung for quick drop-in mapping on CompactLogix/ControlLogix.<br>
-      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/ctw5/AOIs/HEN_CTWE5Parser_CLX20_AOI.zip">
-        HEN_CTWE5Parser_CLX20_AOI.zip
+      <strong>HEN_CTWE5Parser — CasTemp Wireless E5 Rockwell Parser AOI (Rev 1.3, Logix v34):</strong><br>
+      Studio 5000 EtherNet/IP AOI for decoding E5 Output Telegram #3 (E5 → PLC) into measurement, pairing, status, and diagnostic tags. Required UDTs are included in the L5X export.<br>
+      <strong>E5 settings:</strong> Output Telegram <code>3</code>, Input Telegram <code>7</code>; instrument Input <code>64 bytes</code>, Output <code>240 bytes</code> (PLC Input <code>240 SINT</code>, Output <code>64 SINT</code>).<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/ctw5/AOIs/HEN_CTWE5Parser_AOI_LogixV34_Rev1.3.zip" download>
+        HEN_CTWE5Parser_AOI_LogixV34_Rev1.3.zip
       </a>
     </div>
   </li>
 
+  <li>
+    <div>
+      <strong>HEN_CTWE5Writer — CasTemp Wireless E5 Rockwell Writer AOI (Rev 1.2, Logix v34):</strong><br>
+      Studio 5000 EtherNet/IP AOI for building E5 Input Telegram #7 (PLC → E5): Heat Number, Grade, Ladle Empty Time, Superheat Limit, and Ready-to-Cast. Required UDT is included in the L5X export.<br>
+      <strong>E5 settings:</strong> Output Telegram <code>3</code>, Input Telegram <code>7</code>; instrument Input <code>64 bytes</code>, Output <code>240 bytes</code> (PLC Input <code>240 SINT</code>, Output <code>64 SINT</code>).<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/ctw5/AOIs/HEN_CTWE5Writer_AOI_LogixV34_Rev1.2.zip" download>
+        HEN_CTWE5Writer_AOI_LogixV34_Rev1.2.zip
+      </a>
+    </div>
+  </li>
+
+  <li>
+    <div>
+      <strong>HEN_CTWE5 Parser + Writer — CasTemp Wireless E5 Rockwell AOIs (Logix v20, Parser Rev 1.3 / Writer Rev 1.2):</strong><br>
+      Studio 5000 / RSLogix 5000 v20-compatible package containing the CTW E5 Parser Rev 1.3 and Writer Rev 1.2 AOIs, manually converted from the current Logix v34 versions. Functionality and telegram requirements remain the same as the v34 releases.<br>
+      <strong>E5 settings:</strong> Output Telegram <code>3</code>, Input Telegram <code>7</code>; instrument Input <code>64 bytes</code>, Output <code>240 bytes</code> (PLC Input <code>240 SINT</code>, Output <code>64 SINT</code>).<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/ctw5/AOIs/HEN_CTWE5_AOIs_LogixV20_Rev1.3_1.2.zip" download>
+        HEN_CTWE5_AOIs_LogixV20_Rev1.3_1.2.zip
+      </a>
+    </div>
+  </li>
+
+
+
+
 </ul>
 
 
----
 ---
 
 ## CoreTemp / OOD Related
@@ -852,7 +1010,7 @@ search:
   <li>
     <div>
       <strong>CoreTemp NA V3.2 Manual:</strong><br>
-      CoreTemp Manual .<br>
+      CoreTemp Manual.<br>
       <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/coretemp/CoreTemp_NA_V3.2_EN.pdf">
         CoreTemp_NA_V3.2_EN.pdf
       </a>
@@ -861,7 +1019,19 @@ search:
 
   <li>
     <div>
-      <strong>CoreTemp Level-2 Telegram UDTs (TIA Portal) — Setup & Usage:</strong><br>
+      <strong>CoreTemp Siemens Integration Quick Start v1.0 — Illustrated:</strong><br>
+      Step-by-step guide for configuring PROFINET, importing the CoreTemp Siemens FB library and UDTs, mapping the input/output process images,<br>
+      and connecting the communication-health FC, Parser and Writer FBs. Includes actual TIA Portal v18 screenshots, example DB/tag connections, commissioning, and troubleshooting.<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/coretemp/fb-udts/HEN_CoreTemp_Siemens_Quick_Start_v1_0_Illustrated.pdf">
+        HEN_CoreTemp_Siemens_Quick_Start_v1_0_Illustrated.pdf
+      </a>
+    </div>
+  </li>
+
+  <li>
+    <div>
+      <strong>LEGACY / NOT PREFERRED - CoreTemp Level-2 Telegram UDTs (TIA Portal) — Setup & Usage:</strong><br>
+      Earlier Siemens UDT setup guide retained for reference. For new Siemens integrations, use the current CoreTemp Siemens FB Integration Package below.<br>
       This document provides detailed instructions for the import of two ready-made .udt source files into <br>
 	  TIA Portal v18 and map them as structured tags directly over the CoreTemp Level-2 input/output telegram ranges, <br>
 	  then monitor and use the fields in logic.<br>
@@ -873,7 +1043,8 @@ search:
   
   <li>
     <div>
-      <strong>CoreTemp Level-2 Telegram UDTs (TIA Portal) — Setup & Usage Video:</strong><br>
+      <strong>LEGACY / NOT PREFERRED - CoreTemp Level-2 Telegram UDTs (TIA Portal) — Setup & Usage Video:</strong><br>
+      Companion video for the earlier UDT-based setup guide, retained for reference.<br>
       Video illustrating the procedure described in the "CoreTemp Level-2 Telegram UDTs (TIA Portal) — Setup & Usage WIP1.pdf" <br>
       <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/coretemp/Importing+CoreTemp+UDTs.mp4">
         CoreTemp Level-2 Telegram UDTs (TIA Portal) — Setup & Usage Video
@@ -888,6 +1059,23 @@ search:
 
 <ul style="list-style-type: disc; margin-left: 2em; font-size: 1.05em;">
 
+  <li>
+    <div>
+      <strong>CoreTemp Siemens FB Integration Package v1.0 — Illustrated Edition:</strong><br>
+      Preferred Siemens PROFINET integration package for CoreTemp. Developed and validated on S7-1200 with TIA Portal v18 and CoreTemp hardware. Includes:
+      <ul>
+        <li>Unprotected TIA Global Library with Parser and Writer FBs, all required UDTs, and a reusable PROFINET communication-health FC</li>
+        <li>CoreTemp v3.1 High Byte First Industrial Output telegram and applicable Anybus M40 PROFINET GSDML</li>
+        <li>Combined TIA Portal v18 example project with typed I/O mappings and example FB connections</li>
+        <li>Illustrated Quick Start guide and Telegram &amp; Interface Reference, aligned with the CoreTemp NA v3.2 manual</li>
+      </ul>
+      Provides decoded measurements, operating and diagnostic signals, cyclic process-data transmission, and timed command handling.<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/coretemp/fb-udts/HEN_CoreTemp_Siemens_Integration_Package_v1_0_Illustrated.zip">
+        HEN_CoreTemp_Siemens_Integration_Package_v1_0_Illustrated.zip
+      </a>
+    </div>
+  </li>
+
 	<li>
 	  <div>
 		<strong>CoreTemp v3.1 Industrial Output Telegram Definitions (High & Low Byte):</strong><br>
@@ -901,7 +1089,8 @@ search:
 
 	<li>
 	  <div>
-		<strong>CoreTemp Siemens UDT Suite + Parser FB (TIA Portal v18+):</strong><br>
+		<strong>LEGACY / NOT PREFERRED - CoreTemp Siemens UDT Suite + Parser FB:</strong><br>
+        Earlier Siemens Parser/UDT package retained for reference. For new Siemens integrations, use the current Siemens FB Integration Package above.<br>
 		Complete set of Siemens TIA Portal UDTs and SCL Function Block for CoreTemp Level-2 communication. Includes:
 		<ul>
 		  <li><code>udt_CoreTemp_Tx_PLC2CT</code> – Input telegram (PLC → CoreTemp)</li>
@@ -932,7 +1121,7 @@ search:
   <li>
     <div>
       <strong>AlZin-Lab E Instrument E4 Manual v3.1:</strong><br>
-      ...<br>
+      ..<br>
       <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/hen-manuals/AlZin-LabEInstrument_V3.1.0_en-US.pdf">
         AlZin-LabEInstrument_V3.1.0_en-US.pdf
       </a>
@@ -942,7 +1131,7 @@ search:
     <li>
     <div>
       <strong>Celox-Lab E Instrument E4 Manual v3.1:</strong><br>
-      ...<br>
+      ..<br>
       <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/hen-manuals/Celox-LabE+Instrument_V3.1.0_en-US_original.pdf">
         Celox-LabE Instrument_V3.1.0_en-US_original.pdf
       </a>
@@ -1002,7 +1191,7 @@ search:
       <strong>HEN_E4CLXParser_CLX2PLC_AOI_v1_0:</strong><br>
       Studio 5000 Add-On Instruction pack for Celox Lab E4 to CompactLogix/ControlLogix: Parses the E4 EtherNet/IP <br>
 	  SINT[128] input (Status header + Telegram 6) and reassembles data into a PLC-friendly Results UDT (status bits, <br>
-	  TMP/EMF/O(ppm)/AL/C/CJ, date/time, error bytes, heat number, and instrument + PLC timestampss). <br>
+	  TMP/EMF/O(ppm)/AL/C/CJ, date/time, error bytes, heat number, and instrument + PLC timestamps). <br>
 	  Requires Telegram Bus = 6 and Status Bus = Yes.<br>
       <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/e4/HEN_E4CLXParser_CLX2PLC_AOI_v1_0.zip">
         HEN_E4CLXParser_CLX2PLC_AOI_v1_0.zip
@@ -1018,6 +1207,38 @@ search:
 ---
 
 
+## Remote Display Related
+
+### Configuration Forms
+
+<ul style="list-style-type: disc; margin-left: 2em; font-size: 1.05em;">
+
+  <li>
+    <div>
+      <strong>Remote Display Customer Configuration Form (Fillable PDF):</strong><br>
+      Fillable two-page record for documenting site-specific settings for RD251, RD252, RD231, and RD232 displays. <br>
+      Covers configuration menu Sections 1–6 and includes fields for customer, location, display area, model, serial number, date, individual settings, and notes.<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/general/Remote_Display_Customer_Configuration_Form.pdf">
+        Remote_Display_Customer_Configuration_Form.pdf
+      </a>
+    </div>
+  </li>
+
+  <li>
+    <div>
+      <strong>Remote Display Customer Configuration Form – Completed Example:</strong><br>
+      Completed sample showing how to document and save a customer-specific Remote Display configuration using the fillable form.<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/general/Remote_Display_Customer_Configuration_Form_Example.pdf">
+        Remote_Display_Customer_Configuration_Form_Example.pdf
+      </a>
+    </div>
+  </li>
+
+</ul>
+
+---
+
+
 ## EDS/GSDML Related
 
 ### Allen-Bradley
@@ -1027,7 +1248,7 @@ search:
   <li>
     <div>
       <strong>Anybus CompactCom M30 EDS File 005A0000002E0100:</strong><br>
-       The Anybus ABCC CompactCom EtherNet/IP (M30) EDS File 005A0000002E0100 for EIP communication..<br>
+       The Anybus ABCC CompactCom EtherNet/IP (M30) EDS File 005A0000002E0100 for EIP communication.<br>
 	     <ul>Instruments:
 			<li>CasTemp (Windows)</li>
 			<li>DTE/Celox E4</li>
@@ -1042,7 +1263,7 @@ search:
   <li>
     <div>
       <strong>Anybus CompactCom M40 EDS File 005A002B00370100:</strong><br>
-       The Anybus ABCC CompactCom 40 EtherNet/IP EDS File 005A002B00370100 for EIP communication..<br>
+       The Anybus ABCC CompactCom 40 EtherNet/IP EDS File 005A002B00370100 for EIP communication.<br>
 	     <ul>Instruments:
 			<li>CoreTemp</li>
 			<li>Hydris/HydroVAS</li>
@@ -1064,7 +1285,7 @@ search:
   <li>
     <div>
       <strong>Anybus CompactCom PROFINET M30 module File GSDML-V2.25-E4_V703-ABCC-PRT2P-20140910.xml:</strong><br>
-       The Anybus ABCC-PRT (2-Port) CompactCom PROFINET M30 module File GSDML-V2.25-E4_V703-ABCC-PRT2P-20140910.xml for ProfiNet communication..<br>
+       The Anybus ABCC-PRT (2-Port) CompactCom PROFINET M30 module File GSDML-V2.25-E4_V703-ABCC-PRT2P-20140910.xml for ProfiNet communication.<br>
 	     <ul>Instruments:
 			<li>DTE E4</li>
 			<li>Celox E4</li>
@@ -1080,7 +1301,7 @@ search:
   <li>
     <div>
       <strong>Anybus CompactCom PROFINET M40 module File gsdml-v2.33-heraeus-abcc40-pir-20180907.xml:</strong><br>
-       The Anybus ABCC40-PIR CompactCom PROFINET M40 module File gsdml-v2.33-heraeus-abcc40-pir-20180907.xml for ProfiNet communication..<br>
+       The Anybus ABCC40-PIR CompactCom PROFINET M40 module File gsdml-v2.33-heraeus-abcc40-pir-20180907.xml for ProfiNet communication.<br>
 	     <ul>Instruments:
 			<li>CoreTemp</li>
 			<li>Hydris/HydroVAS</li>
@@ -1095,7 +1316,7 @@ search:
     <li>
     <div>
       <strong>Anybus CompactCom PROFINET M40 module File gsdml/gsdml-v2.33-heraeus-ctw5-20230101.zip:</strong><br>
-       The Anybus ABCC40-PIR CompactCom PROFINET M40 module File gsdml-v2.33-heraeus-ctw5-20230101.zip for ProfiNet communication..<br>
+       The Anybus ABCC40-PIR CompactCom PROFINET M40 module File gsdml-v2.33-heraeus-ctw5-20230101.zip for ProfiNet communication.<br>
 	     <ul>Instruments:
 			<li>CasTemp E5</li>
 		 </ul>	   
@@ -1112,7 +1333,7 @@ search:
        Beckhoff EL6631 GSDML for Siemens Step 7 (ProfiNet):<br>
 	   GSDML file package for installing the Beckhoff EL6631 ProfiNet device description into Siemens Step 7 hardware configuration. <br>
 	   Use this file to create the EL6631 hardware image, add the ProfiNet IO device to the PLC project, and map the required <br>
-	   100 WORD input/output module for Heraeus iM2 / SensorLab Steel (SLS) communications..<br>
+	   100 WORD input/output module for Heraeus iM2 / SensorLab Steel (SLS) communications.<br>
 	     <ul>Instruments:
 			<li>IM²/SensorLab Steel</li>
 		 </ul>	   
@@ -1126,10 +1347,6 @@ search:
 
 
 </ul>
----
-
-
-
 ---
 
 
@@ -1179,7 +1396,7 @@ search:
 
      <li>
     <div>
-      <strong>Heraeus EIP Test Station - Starting DB - Customer Table PArtially Prefilled:</strong><br>
+      <strong>Heraeus EIP Test Station - Starting DB - Customer Table Partially Prefilled:</strong><br>
        .<br>
 
       <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/HeraeusPublish/TestHistory_Customers_Only.db">
