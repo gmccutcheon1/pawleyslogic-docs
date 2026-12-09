@@ -1030,6 +1030,19 @@ search:
 
   <li>
     <div>
+      <strong>CoreTemp Siemens Function Block Implementation (Rev 1.0, PDF):</strong><br>
+      Illustrated, step-by-step guide for implementing the CoreTemp Parser and Writer FBs in Siemens TIA Portal v18.<br>
+      Covers retrieving the Global Library, importing FBs and UDTs, mapping contiguous PLC input/output memory, creating the application DB,
+      configuring optional PROFINET communications monitoring, connecting FB parameters, and compiling the PLC program.<br>
+      Includes annotated screenshots and practical explanations of measurement results, customer readiness, process data, and command requests.<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/coretemp/fb-udts/CoreTemp_Siemens_FB_Implementation_Rev1.0.pdf">
+        CoreTemp_Siemens_FB_Implementation_Rev1.0.pdf
+      </a>
+    </div>
+  </li>
+
+  <li>
+    <div>
       <strong>LEGACY / NOT PREFERRED - CoreTemp Level-2 Telegram UDTs (TIA Portal) — Setup & Usage:</strong><br>
       Earlier Siemens UDT setup guide retained for reference. For new Siemens integrations, use the current CoreTemp Siemens FB Integration Package below.<br>
       This document provides detailed instructions for the import of two ready-made .udt source files into <br>
