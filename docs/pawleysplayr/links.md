@@ -1019,6 +1019,19 @@ search:
 
   <li>
     <div>
+      <strong>CoreTemp — PROFINET Instrument Configuration (Rev 1.0, PDF):</strong><br>
+      Illustrated, step-by-step field guide for configuring CoreTemp for PROFINET communication with Siemens PLCs.<br>
+      Covers configuration login, Level-2 menu navigation, adding and configuring the PROFINET device and module rows,
+      assigning the high-byte-first input and v3.1 output telegrams, saving settings, and checking communications status.<br>
+      Explains that the PROFINET device name and IP address are assigned externally by the customer's controls personnel.<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/coretemp/CoreTemp_PROFINET_Instrument_Configuration_Rev1.0.pdf">
+        CoreTemp_PROFINET_Instrument_Configuration_Rev1.0.pdf
+      </a>
+    </div>
+  </li>
+
+  <li>
+    <div>
       <strong>CoreTemp Siemens Integration Quick Start v1.0 — Illustrated:</strong><br>
       Step-by-step guide for configuring PROFINET, importing the CoreTemp Siemens FB library and UDTs, mapping the input/output process images,<br>
       and connecting the communication-health FC, Parser and Writer FBs. Includes actual TIA Portal v18 screenshots, example DB/tag connections, commissioning, and troubleshooting.<br>
