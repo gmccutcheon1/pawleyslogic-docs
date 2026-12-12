@@ -588,6 +588,19 @@ search:
 
   <li>
     <div>
+      <strong>Hydris / HydroVAS — Studio 5000 EtherNet/IP Module Configuration (Rev 1.0, PDF):</strong><br>
+      Illustrated, step-by-step guide for creating and configuring the Hydris/HydroVAS EtherNet/IP module in Studio 5000 for CompactLogix/ControlLogix PLCs.<br>
+      Covers selecting the Anybus CompactCom 40 module using the EDS, assigning the module name and IP address, setting I/O sizes (standard PLC Input <code>244 SINT</code> and Output <code>64 SINT</code>),
+      reviewing default connection settings, identifying the generated controller tags, and verifying the offline configuration and live EtherNet/IP connection.<br>
+      Independent of telegram selection and parsing method; suitable for custom PLC logic or the optional HEN Add-On Instructions. Match the I/O sizes to the actual instrument configuration.<br>
+      <a href="https://pawleyslogic-downloads.s3.us-east-2.amazonaws.com/hyd/Hydris_HydroVAS_Studio_5000_EtherNetIP_Module_Configuration_Rev1.0.pdf">
+        Hydris_HydroVAS_Studio_5000_EtherNetIP_Module_Configuration_Rev1.0.pdf
+      </a>
+    </div>
+  </li>
+
+  <li>
+    <div>
       <strong>Hydris / HydroVAS Rockwell AOI Integration Guide v4.0 / v1.0:</strong><br>
       Current customer and field guide for installing, configuring, and commissioning the Hydris Rockwell Parser v4.0 and Writer v1.0 AOIs.<br>
       Covers the Anybus M40 EDS, EtherNet/IP module setup, AOI import and connections, PLCAligned v2 telegram requirements, example routines, commissioning, and troubleshooting.<br>
